@@ -1,1 +1,6 @@
-Welcome to the corehunter3 wiki!
+Welcome to the CoreHunter 3 wiki.
+
+Contributor guidelines
+----------------------
+
+ - [Coding style](Coding-style.md)
