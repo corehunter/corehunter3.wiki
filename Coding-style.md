@@ -1,6 +1,3 @@
-Coding style
-============
-
 This document describes the coding standards followed in the CoreHunter 3 project. Coding style is automatically verified with the [Maven Checkstyle plugin][maven-checkstyle] during the `verify` phase. Any violations will fail the build. The [checkstyle configuration file][checkstyle-file] is contained in the CoreHunter `build-tools` module.
 
 Source files
