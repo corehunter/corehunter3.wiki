@@ -27,23 +27,22 @@ General formatting
 1. Tab characters are not allowed. Four spaces are used for indentation.
 2. Comments are indented at the same level as the surrounding code.
 3. The maximum line length is 120 characters, except for package or import statements and lines containing an URL. Wrapping package or import statements is not allowed.
-4. Whitespace is required around the following tokens: `=`, `&`, `&=`, `|`, `|=`, `>>>`, `>>>=`, `^`, `^=`, `:`, `/`, `/=`, `==`, `>=`, `>`, `&&`, `{`, `<=`, `||`, `<`, `-`, `-=`, `%`, `%=`, `!=`, `+`, `+=`, `?`, `}`, `<<`, `<<=`, `>>`, `>>=`, `*`, `*=`, `do`, `while`, `for`, `if`, `then`, `else`, `try`, `catch`, `finally`, `return`, `switch`, `synchronized`, `assert`. Whitespace is also required around a list of statements. Empty blocks (`{}`) are allowed in certain cases (see [blocks](#blocks)).
-5. Whitespace around the Generic tokens (angle brackets) `<` and `>` should correspond to the typical convention. For more details, see <http://checkstyle.sourceforge.net/config_whitespace.html#GenericWhitespace>.
-6. Multiple statements per line are not allowed.
-7. Long-valued integer literals use an uppercase `L` suffix, never lowercase (to avoid confusion with the digit `1`).
-8. Empty line separators are required after header, package, all import declarations, fields, constructors, methods, nested classes, static initializers and instance initializers. Static imports should be separated from other imports.
-9. When a line is broken at a dot, the break comes before the dot.
-10. When a line is broken at a comma, the break comes after the comma.
-11. When a line is broken at an operator, the break comes before the symbol.
-12. All names of classes, variables, methods, etc. consist of letters and digits only and are formatted in camel case, except for constants (see below). The abbreviation `IT` is allowed in the name of integration test classes.
-13. The names of classes, interfaces, enums and annotations start with an upper case letter.
-14. The names of non-static fields, static non-final fields, method and catch parameters, local variables and methods start with a lower case letter.
-15. The names of constants (static final fields) match the pattern `^[A-Z][A-Z0-9]*(_[A-Z0-9]+)*$`. This means that the names must contain only upper case letters and digits. Words are separated with underscores and the name is required to start with a letter. Multiple consecutive underscores are not allowed.
-16. For the name of type variables used in generic classes, interfaces and methods, there are two allowed styles:
+4. Whitespace around the Generic tokens (angle brackets) `<` and `>` should correspond to the typical convention. For more details, see <http://checkstyle.sourceforge.net/config_whitespace.html#GenericWhitespace>.
+5. Multiple statements per line are not allowed.
+6. Long-valued integer literals use an uppercase `L` suffix, never lowercase (to avoid confusion with the digit `1`).
+7. Empty line separators are required after header, package, all import declarations, fields, constructors, methods, nested classes, static initializers and instance initializers. Static imports should be separated from other imports.
+8. When a line is broken at a dot, the break comes before the dot.
+9. When a line is broken at a comma, the break comes after the comma.
+10. When a line is broken at an operator, the break comes before the symbol.
+11. All names of classes, variables, methods, etc. consist of letters and digits only and are formatted in camel case, except for constants (see below). The abbreviation `IT` is allowed in the name of integration test classes.
+12. The names of classes, interfaces, enums and annotations start with an upper case letter.
+13. The names of non-static fields, static non-final fields, method and catch parameters, local variables and methods start with a lower case letter.
+14. The names of constants (static final fields) match the pattern `^[A-Z][A-Z0-9]*(_[A-Z0-9]+)*$`. This means that the names must contain only upper case letters and digits. Words are separated with underscores and the name is required to start with a letter. Multiple consecutive underscores are not allowed.
+15. For the name of type variables used in generic classes, interfaces and methods, there are two allowed styles:
  1. A single capital letter, optionally followed by a single number (e.g. `E`, `T`, `T2`).
  2. A name that complies with the rules for classes (see above) followed by a capital letter `T` or the word `Type`.
-17. Overload methods are grouped together.
-18. For a method definition, constructor definition, method call or constructor invocation, the left parenthesis is required to come immediately after the identifier, i.e. on the same line and without whitespace after the identifier.
+16. Overload methods are grouped together.
+17. For a method definition, constructor definition, method call or constructor invocation, the left parenthesis is required to come immediately after the identifier, i.e. on the same line and without whitespace after the identifier.
 
 Blocks
 ------
