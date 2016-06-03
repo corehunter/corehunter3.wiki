@@ -31,7 +31,7 @@ General formatting
 8. When a line is broken at a dot, the break comes before the dot.
 9. When a line is broken at a comma, the break comes after the comma.
 10. When a line is broken at an operator, the break comes before the symbol.
-11. All names of classes, variables, methods, etc. consist of letters and digits only and are formatted in camel case, except for constants (see below). The abbreviation `IT` is allowed in the name of integration test classes.
+11. All names of classes, variables, methods, etc. consist of letters and digits only and are formatted in camel case, except for constants (see below). The abbreviation `IT` is allowed in the name of integration test classes. Also `API` is allowed.
 12. The names of classes, interfaces, enums and annotations start with an upper case letter.
 13. The names of non-static fields, static non-final fields, method and catch parameters, local variables and methods start with a lower case letter.
 14. The names of constants (static final fields) match the pattern `^[A-Z][A-Z0-9]*(_[A-Z0-9]+)*$`. This means that the names must contain only upper case letters and digits. Words are separated with underscores and the name is required to start with a letter. Multiple consecutive underscores are not allowed.
