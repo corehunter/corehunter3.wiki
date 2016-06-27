@@ -11,6 +11,6 @@
 |Average Accession to Nearest Entry |               | Phenotypic | Gowers Distance |
 |Average Accession to Nearest Entry |               | Genotypic  | Modified Rogers, Cavalli-Sforza Edwards|
 |Average Accession to Nearest Entry |               | Distances  | Predefined Matrix |
-|Coverage                           |               | Phenotypic | - |
-|Heterozygous Loci                  |               | Phenotypic | - |
-|Shannon Diversity                  |               | Phenotypic | - |
+|Coverage                           |               | Genotypic  | - |
+|Heterozygous Loci                  |               | Genotypic  | - |
+|Shannon Diversity                  |               | Genotypic  | - |
