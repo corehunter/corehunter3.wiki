@@ -48,7 +48,7 @@ Now commit and push the changes to GitHub with
 
 ```
 git add pom.xml '**/pom.xml'
-git commit
+git commit -m "set versions to x.y.z"
 git push
 ```
 
