@@ -54,4 +54,33 @@ git push
 
 ## Create pull request
 
-On GitHub, create a pull request to merge `release/x.y.z` into `master`.
+On GitHub, create a pull request to merge `release/x.y.z` into `master`. Wait until all checks have passed. If there are any issues, fix them in the release branch.
+
+## Finish release
+
+After any issues reported in the pull request have been fixed, finish the release with
+
+```
+git flow release finish x.y.z
+```
+
+Executing this command will
+ 1. Merge the release branch `release/x.y.z` into `master`. The corresponding pull request on GitHub will be automatically closed.
+ 2. Tag the release with its name `x.y.z`.
+ 3. Back-merge the release into `develop`.
+ 4. Remove the release branch `release/x.y.z`.
+
+Push the newly created tag with
+
+```
+git push --tags
+```
+
+### Publish release on GitHub
+
+**TODO**
+
+## Start new development version
+
+**TODO**
+
