@@ -1,0 +1,1 @@
+This page describes how to release version `x.y.z` of Core Hunter.
