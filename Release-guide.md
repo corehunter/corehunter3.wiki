@@ -78,9 +78,11 @@ git push --tags
 
 ### Publish release on GitHub
 
-**TODO**
+Go to https://github.com/corehunter/corehunter3/releases and publish a release for the newly added tag `x.y.z`.
 
 ## Start new development version
+
+On the `develop` branch, update the version of all (sub)modules to start the new development version. Again, this can easily be done with the maven versions plugin:
 
 **TODO**
 
