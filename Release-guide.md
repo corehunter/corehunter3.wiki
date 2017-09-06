@@ -58,7 +58,15 @@ On GitHub, create a pull request to merge `release/x.y.z` into `master`. Wait un
 
 ## Finish release
 
-After any issues reported in the pull request have been fixed, finish the release with
+After any issues reported in the pull request have been fixed, deploy the release to Maven Central with
+
+```
+mvn -P release clean deploy
+```
+
+Maven will ask to sign the produced artifacts. Instructions for setting up your PGP signature are provided [here](http://central.sonatype.org/pages/working-with-pgp-signatures.html).
+
+After a successful deploy, finish the release with
 
 ```
 git flow release finish x.y.z
