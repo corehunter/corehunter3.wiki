@@ -80,25 +80,15 @@ Executing this command will
  3. Back-merge the release into `develop`.
  4. Remove the release branch `release/x.y.z`.
 
-You should now be back on the `develop` branch. Push changes to `develop` with
-
-```
-git push
-```
-
-and the newly created tag with
-
-```
-git push --tags
-```
-
-Now merge the pull request on GitHub and delete the remote branch `release/x.y.z`. Afterwards, checkout `master` locally and sync with the remote `master`:
+You should now be back on the `develop` branch. Switch to `master` and push the merge and new release tag with
 
 ```
 git checkout master
-git pull
 git push
+git push --tags
 ```
+
+The pull request on GitHub should now automatically be closed.
 
 ### Publish release on GitHub
 
@@ -106,7 +96,7 @@ Go to https://github.com/corehunter/corehunter3/releases and publish a release f
 
 ## Start new development version
 
-On the `develop` branch, update the version of all (sub)modules to start the new development version. Again, this can easily be done with the maven versions plugin:
+Switch back to the `develop` branch, and update the version of all (sub)modules to start the new development version. Again, this can easily be done with the maven versions plugin:
 
 ```
 git checkout develop
