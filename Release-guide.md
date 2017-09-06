@@ -64,7 +64,7 @@ After any issues reported in the pull request have been fixed, deploy the releas
 mvn -P release clean deploy
 ```
 
-Maven will ask to sign the produced artifacts. Instructions for setting up your PGP signature are provided [here](http://central.sonatype.org/pages/working-with-pgp-signatures.html).
+Maven will sign all produced artifacts, and may therefore ask for your passphrase. Instructions for setting up a PGP signature are provided [here](http://central.sonatype.org/pages/working-with-pgp-signatures.html).
 
 ## Finish release
 
